@@ -1,0 +1,142 @@
+.meteo-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.meteo-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.meteo-card h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.meteo-icon {
+  margin: -20px 0;
+}
+
+.meteo-icon img {
+  width: 150px;
+  height: 150px;
+}
+
+.meteo-temp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.temperature {
+  font-size: 64px;
+  font-weight: bold;
+  color: #333;
+  line-height: 1;
+}
+
+.ressenti {
+  color: #666;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.meteo-description {
+  font-size: 20px;
+  color: #444;
+  margin: 10px 0 20px;
+  text-transform: capitalize;
+}
+
+.meteo-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.soleil-info {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+  color: #555;
+}
+
+.derniere-maj {
+  font-size: 12px;
+  color: #999;
+  margin-top: 15px;
+}
+
+/* Loading spinner */
+.loading {
+  text-align: center;
+  color: white;
+}
+
+.spinner {
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top: 4px solid white;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error {
+  text-align: center;
+  color: white;
+}
+
+.error button {
+  background: white;
+  color: #764ba2;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s;
+}
+
+.error button:hover {
+  transform: scale(1.05);
+}
